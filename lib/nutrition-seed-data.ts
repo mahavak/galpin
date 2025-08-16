@@ -1,0 +1,425 @@
+import { Database } from '@/types/database'
+
+type FoodInsert = Database['public']['Tables']['foods']['Insert']
+
+// Common foods database with nutrition information per 100g
+export const commonFoods: FoodInsert[] = [
+  // Proteins
+  {
+    name: 'Chicken Breast (skinless)',
+    brand: null,
+    category: 'protein',
+    calories_per_100g: 165,
+    protein_per_100g: 31,
+    carbs_per_100g: 0,
+    fat_per_100g: 3.6,
+    fiber_per_100g: 0,
+    sugar_per_100g: 0,
+    sodium_per_100g: 74,
+    serving_size_g: 100,
+    serving_description: '1 medium breast',
+    is_verified: true
+  },
+  {
+    name: 'Salmon (Atlantic, farmed)',
+    brand: null,
+    category: 'protein',
+    calories_per_100g: 208,
+    protein_per_100g: 25,
+    carbs_per_100g: 0,
+    fat_per_100g: 12,
+    fiber_per_100g: 0,
+    sugar_per_100g: 0,
+    sodium_per_100g: 59,
+    serving_size_g: 100,
+    serving_description: '1 fillet',
+    is_verified: true
+  },
+  {
+    name: 'Greek Yogurt (plain, non-fat)',
+    brand: null,
+    category: 'dairy',
+    calories_per_100g: 59,
+    protein_per_100g: 10,
+    carbs_per_100g: 3.6,
+    fat_per_100g: 0.4,
+    fiber_per_100g: 0,
+    sugar_per_100g: 3.6,
+    sodium_per_100g: 36,
+    serving_size_g: 170,
+    serving_description: '3/4 cup',
+    is_verified: true
+  },
+  {
+    name: 'Eggs (whole, large)',
+    brand: null,
+    category: 'protein',
+    calories_per_100g: 155,
+    protein_per_100g: 13,
+    carbs_per_100g: 1.1,
+    fat_per_100g: 11,
+    fiber_per_100g: 0,
+    sugar_per_100g: 1.1,
+    sodium_per_100g: 124,
+    serving_size_g: 50,
+    serving_description: '1 large egg',
+    is_verified: true
+  },
+  {
+    name: 'Whey Protein Powder',
+    brand: null,
+    category: 'protein',
+    calories_per_100g: 400,
+    protein_per_100g: 80,
+    carbs_per_100g: 6,
+    fat_per_100g: 6,
+    fiber_per_100g: 2,
+    sugar_per_100g: 4,
+    sodium_per_100g: 400,
+    serving_size_g: 30,
+    serving_description: '1 scoop',
+    is_verified: true
+  },
+
+  // Carbohydrates
+  {
+    name: 'Oats (rolled, dry)',
+    brand: null,
+    category: 'grain',
+    calories_per_100g: 389,
+    protein_per_100g: 17,
+    carbs_per_100g: 66,
+    fat_per_100g: 7,
+    fiber_per_100g: 10,
+    sugar_per_100g: 1,
+    sodium_per_100g: 2,
+    serving_size_g: 40,
+    serving_description: '1/2 cup dry',
+    is_verified: true
+  },
+  {
+    name: 'Brown Rice (cooked)',
+    brand: null,
+    category: 'grain',
+    calories_per_100g: 112,
+    protein_per_100g: 2.6,
+    carbs_per_100g: 23,
+    fat_per_100g: 0.9,
+    fiber_per_100g: 1.8,
+    sugar_per_100g: 0.4,
+    sodium_per_100g: 1,
+    serving_size_g: 150,
+    serving_description: '3/4 cup cooked',
+    is_verified: true
+  },
+  {
+    name: 'Sweet Potato (baked)',
+    brand: null,
+    category: 'vegetable',
+    calories_per_100g: 90,
+    protein_per_100g: 2,
+    carbs_per_100g: 21,
+    fat_per_100g: 0.1,
+    fiber_per_100g: 3.3,
+    sugar_per_100g: 6.8,
+    sodium_per_100g: 6,
+    serving_size_g: 150,
+    serving_description: '1 medium potato',
+    is_verified: true
+  },
+  {
+    name: 'Banana',
+    brand: null,
+    category: 'fruit',
+    calories_per_100g: 89,
+    protein_per_100g: 1.1,
+    carbs_per_100g: 23,
+    fat_per_100g: 0.3,
+    fiber_per_100g: 2.6,
+    sugar_per_100g: 12,
+    sodium_per_100g: 1,
+    serving_size_g: 120,
+    serving_description: '1 medium banana',
+    is_verified: true
+  },
+  {
+    name: 'Quinoa (cooked)',
+    brand: null,
+    category: 'grain',
+    calories_per_100g: 120,
+    protein_per_100g: 4.4,
+    carbs_per_100g: 22,
+    fat_per_100g: 1.9,
+    fiber_per_100g: 2.8,
+    sugar_per_100g: 0.9,
+    sodium_per_100g: 7,
+    serving_size_g: 150,
+    serving_description: '3/4 cup cooked',
+    is_verified: true
+  },
+
+  // Healthy Fats
+  {
+    name: 'Avocado',
+    brand: null,
+    category: 'fat',
+    calories_per_100g: 160,
+    protein_per_100g: 2,
+    carbs_per_100g: 9,
+    fat_per_100g: 15,
+    fiber_per_100g: 7,
+    sugar_per_100g: 0.7,
+    sodium_per_100g: 7,
+    serving_size_g: 150,
+    serving_description: '1 medium avocado',
+    is_verified: true
+  },
+  {
+    name: 'Almonds',
+    brand: null,
+    category: 'nut_seed',
+    calories_per_100g: 579,
+    protein_per_100g: 21,
+    carbs_per_100g: 22,
+    fat_per_100g: 50,
+    fiber_per_100g: 12,
+    sugar_per_100g: 4.4,
+    sodium_per_100g: 1,
+    serving_size_g: 28,
+    serving_description: '1 oz (24 almonds)',
+    is_verified: true
+  },
+  {
+    name: 'Olive Oil (extra virgin)',
+    brand: null,
+    category: 'fat',
+    calories_per_100g: 884,
+    protein_per_100g: 0,
+    carbs_per_100g: 0,
+    fat_per_100g: 100,
+    fiber_per_100g: 0,
+    sugar_per_100g: 0,
+    sodium_per_100g: 2,
+    serving_size_g: 15,
+    serving_description: '1 tablespoon',
+    is_verified: true
+  },
+  {
+    name: 'Chia Seeds',
+    brand: null,
+    category: 'nut_seed',
+    calories_per_100g: 486,
+    protein_per_100g: 17,
+    carbs_per_100g: 42,
+    fat_per_100g: 31,
+    fiber_per_100g: 34,
+    sugar_per_100g: 0,
+    sodium_per_100g: 16,
+    serving_size_g: 12,
+    serving_description: '1 tablespoon',
+    is_verified: true
+  },
+
+  // Vegetables
+  {
+    name: 'Spinach (raw)',
+    brand: null,
+    category: 'vegetable',
+    calories_per_100g: 23,
+    protein_per_100g: 2.9,
+    carbs_per_100g: 3.6,
+    fat_per_100g: 0.4,
+    fiber_per_100g: 2.2,
+    sugar_per_100g: 0.4,
+    sodium_per_100g: 79,
+    serving_size_g: 30,
+    serving_description: '1 cup fresh',
+    is_verified: true
+  },
+  {
+    name: 'Broccoli (raw)',
+    brand: null,
+    category: 'vegetable',
+    calories_per_100g: 34,
+    protein_per_100g: 2.8,
+    carbs_per_100g: 7,
+    fat_per_100g: 0.4,
+    fiber_per_100g: 2.6,
+    sugar_per_100g: 1.5,
+    sodium_per_100g: 33,
+    serving_size_g: 90,
+    serving_description: '1 cup chopped',
+    is_verified: true
+  },
+  {
+    name: 'Bell Pepper (red)',
+    brand: null,
+    category: 'vegetable',
+    calories_per_100g: 31,
+    protein_per_100g: 1,
+    carbs_per_100g: 7,
+    fat_per_100g: 0.3,
+    fiber_per_100g: 2.5,
+    sugar_per_100g: 4.2,
+    sodium_per_100g: 4,
+    serving_size_g: 120,
+    serving_description: '1 medium pepper',
+    is_verified: true
+  },
+
+  // Fruits
+  {
+    name: 'Blueberries',
+    brand: null,
+    category: 'fruit',
+    calories_per_100g: 57,
+    protein_per_100g: 0.7,
+    carbs_per_100g: 14,
+    fat_per_100g: 0.3,
+    fiber_per_100g: 2.4,
+    sugar_per_100g: 10,
+    sodium_per_100g: 1,
+    serving_size_g: 150,
+    serving_description: '1 cup',
+    is_verified: true
+  },
+  {
+    name: 'Apple (with skin)',
+    brand: null,
+    category: 'fruit',
+    calories_per_100g: 52,
+    protein_per_100g: 0.3,
+    carbs_per_100g: 14,
+    fat_per_100g: 0.2,
+    fiber_per_100g: 2.4,
+    sugar_per_100g: 10,
+    sodium_per_100g: 1,
+    serving_size_g: 180,
+    serving_description: '1 medium apple',
+    is_verified: true
+  },
+  {
+    name: 'Strawberries',
+    brand: null,
+    category: 'fruit',
+    calories_per_100g: 32,
+    protein_per_100g: 0.7,
+    carbs_per_100g: 8,
+    fat_per_100g: 0.3,
+    fiber_per_100g: 2,
+    sugar_per_100g: 4.9,
+    sodium_per_100g: 1,
+    serving_size_g: 150,
+    serving_description: '1 cup sliced',
+    is_verified: true
+  },
+
+  // Beverages
+  {
+    name: 'Milk (2% fat)',
+    brand: null,
+    category: 'dairy',
+    calories_per_100g: 50,
+    protein_per_100g: 3.3,
+    carbs_per_100g: 4.8,
+    fat_per_100g: 2,
+    fiber_per_100g: 0,
+    sugar_per_100g: 4.8,
+    sodium_per_100g: 44,
+    serving_size_g: 240,
+    serving_description: '1 cup',
+    is_verified: true
+  },
+  {
+    name: 'Almond Milk (unsweetened)',
+    brand: null,
+    category: 'beverage',
+    calories_per_100g: 15,
+    protein_per_100g: 0.6,
+    carbs_per_100g: 0.6,
+    fat_per_100g: 1.2,
+    fiber_per_100g: 0.4,
+    sugar_per_100g: 0,
+    sodium_per_100g: 67,
+    serving_size_g: 240,
+    serving_description: '1 cup',
+    is_verified: true
+  },
+
+  // Sports/Performance Foods
+  {
+    name: 'Tart Cherry Juice',
+    brand: null,
+    category: 'beverage',
+    calories_per_100g: 50,
+    protein_per_100g: 0.5,
+    carbs_per_100g: 12,
+    fat_per_100g: 0.1,
+    fiber_per_100g: 0,
+    sugar_per_100g: 12,
+    sodium_per_100g: 5,
+    serving_size_g: 240,
+    serving_description: '1 cup',
+    is_verified: true
+  },
+  {
+    name: 'Honey',
+    brand: null,
+    category: 'other',
+    calories_per_100g: 304,
+    protein_per_100g: 0.3,
+    carbs_per_100g: 82,
+    fat_per_100g: 0,
+    fiber_per_100g: 0.2,
+    sugar_per_100g: 82,
+    sodium_per_100g: 4,
+    serving_size_g: 21,
+    serving_description: '1 tablespoon',
+    is_verified: true
+  },
+  {
+    name: 'Dark Chocolate (70-85% cacao)',
+    brand: null,
+    category: 'other',
+    calories_per_100g: 598,
+    protein_per_100g: 8,
+    carbs_per_100g: 46,
+    fat_per_100g: 43,
+    fiber_per_100g: 11,
+    sugar_per_100g: 24,
+    sodium_per_100g: 20,
+    serving_size_g: 28,
+    serving_description: '1 oz (1 square)',
+    is_verified: true
+  }
+]
+
+// Dr. Galpin's recommended foods for specific protocols
+export const galpinProtocolFoods = {
+  'anti-inflammatory': [
+    'Salmon (Atlantic, farmed)',
+    'Tart Cherry Juice',
+    'Dark Chocolate (70-85% cacao)',
+    'Blueberries',
+    'Spinach (raw)',
+    'Olive Oil (extra virgin)'
+  ],
+  'pre-endurance': [
+    'Oats (rolled, dry)',
+    'Banana',
+    'Honey',
+    'Sweet Potato (baked)'
+  ],
+  'post-strength': [
+    'Whey Protein Powder',
+    'Chicken Breast (skinless)',
+    'Greek Yogurt (plain, non-fat)',
+    'Quinoa (cooked)'
+  ],
+  'time-restricted-opener': [
+    'Greek Yogurt (plain, non-fat)',
+    'Blueberries',
+    'Almonds',
+    'Chia Seeds'
+  ]
+}
